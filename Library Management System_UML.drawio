@@ -1,0 +1,123 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="C5znTl19xRnZQHd5lMxw">
+    <mxGraphModel dx="1062" dy="619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-1" value="LoginManager&amp;nbsp;" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;perimeterSpacing=0;" parent="1" vertex="1">
+          <mxGeometry x="529" y="499" width="291" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-2" value="+ login(user: string*): bool&lt;div&gt;# handleUser(filename: string&amp;amp;):bool&lt;br&gt;#&amp;nbsp; Authentication(filename1:string):bool&lt;/div&gt;&lt;div&gt;#&amp;nbsp; Signup(filename2: string&amp;amp;):bool&lt;/div&gt;&lt;div&gt;# GeneratePassowrd(length: int):string&lt;/div&gt;&lt;div&gt;# CheckPasswordStrenth(Password: string&amp;amp;):string&lt;/div&gt;&lt;div&gt;#&amp;nbsp; getMaskedPassword():string&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" parent="zOpb9OyMeNOOgw9cBDXQ-1" vertex="1">
+          <mxGeometry y="50" width="291" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-9" value="Book" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="510" width="220" height="1140" as="geometry">
+            <mxRectangle x="190" y="730" width="80" height="50" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-10" value="- bookID: int&lt;br&gt;- title: string&lt;br&gt;- author: string&lt;div&gt;- genre: string&lt;/div&gt;&lt;div&gt;- publisher: string&lt;/div&gt;&lt;div&gt;- publicationDate: string&lt;/div&gt;&lt;div&gt;- isbn: string&lt;/div&gt;&lt;div&gt;- language: string&lt;/div&gt;&lt;div&gt;- edition: string&lt;/div&gt;&lt;div&gt;- numberofPages: int&lt;/div&gt;&lt;div&gt;- shelfLocation: string&lt;/div&gt;&lt;div&gt;- accessNumber: int&lt;/div&gt;&lt;div&gt;- accessNumber: int&lt;/div&gt;&lt;div&gt;- bindingType: string&lt;/div&gt;&lt;div&gt;- bookCondition: string&lt;/div&gt;&lt;div&gt;- keywords: string&lt;/div&gt;&lt;div&gt;- summary: string&lt;/div&gt;&lt;div&gt;- classification: string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ Book()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ setBookID(id: int&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getBookID(): int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setTitle(t: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getTitle(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setAuthor(a: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getAuthor(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setGenre(g: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getGenre(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setPublisher(p: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getPublisher(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setPublicationDate(pd: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getPublicationDate(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setISBN(i: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getISBN(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setLanguage(l: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getLanguage(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setEdition(e: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getEdition(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setNumberOfPages(p: int&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getNumberOfPages(): int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setShelfLocation(sl: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getShelfLocation(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setAccessNumber(an: int&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getAccessNumber(): int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setAvailabilityStatus(status: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getAvailabilityStatus(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setBindingType(bt: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getBindingType(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setBookCondition(bc: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getBookCondition(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setKeywords(k: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getKeywords(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setSummary(s: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getSummary(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ setClassification(c: string&amp;amp;)&lt;/div&gt;&lt;div&gt;+ getClassification(): string&lt;/div&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" parent="zOpb9OyMeNOOgw9cBDXQ-9" vertex="1">
+          <mxGeometry y="50" width="220" height="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-12" value="" style="endArrow=none;html=1;rounded=0;entryX=1.02;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;" parent="zOpb9OyMeNOOgw9cBDXQ-9" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-3" y="330" as="sourcePoint" />
+            <mxPoint x="221.4000000000001" y="330.1300000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-13" value="Librarian" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="523" y="731" width="482" height="349" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-17" value="" style="endArrow=none;html=1;rounded=0;" parent="zOpb9OyMeNOOgw9cBDXQ-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="109" as="sourcePoint" />
+            <mxPoint x="160" y="109" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-4" value="" style="endArrow=none;html=1;rounded=0;exitX=0.351;exitY=0.197;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.003;entryY=0.201;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="zOpb9OyMeNOOgw9cBDXQ-13" target="zOpb9OyMeNOOgw9cBDXQ-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160.16200000000003" y="108.90300000000025" as="sourcePoint" />
+            <mxPoint x="449.8359999999998" y="108.90300000000025" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-14" value="&lt;div&gt;- books: Book*&amp;nbsp;&lt;/div&gt;&lt;div&gt;- size: int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ Librarian()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ GenerateToken(): int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ setBookSize(s: int):void&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ loginUser():void&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ InputBooks():void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ AddBook()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ RemoveBook()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ ProcessBorrowRequests()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ ProcessReturnRequests()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ CalculateFine()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ SaveFineToFile(username :string&amp;amp;, overDueDays:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;int, fineAmount: double):void&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ SaveBooksToFile()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" parent="zOpb9OyMeNOOgw9cBDXQ-13" vertex="1">
+          <mxGeometry y="50" width="482" height="299" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-18" value="Member" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="1120" width="390" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-27" value="" style="endArrow=none;html=1;rounded=0;exitX=0.009;exitY=0.316;exitDx=0;exitDy=0;exitPerimeter=0;" parent="zOpb9OyMeNOOgw9cBDXQ-18" source="zOpb9OyMeNOOgw9cBDXQ-19" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="100" as="sourcePoint" />
+            <mxPoint x="391" y="101" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-19" value="&lt;div&gt;- books: Book*&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- size: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div style=&quot;&quot;&gt;+ Member()&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ loginUser()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ RequestBorrowBook(&lt;/span&gt;bookID:string, memberName:string&amp;amp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;)&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ BorrowBookInput()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ RequestReturnBook(&lt;/span&gt;bookID:string, memberName:string&amp;amp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;)&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ ReturnBookInput()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" parent="zOpb9OyMeNOOgw9cBDXQ-18" vertex="1">
+          <mxGeometry y="50" width="390" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-28" value="Library" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="515" y="1380" width="240" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-33" value="" style="endArrow=none;html=1;rounded=0;entryX=0.996;entryY=0.293;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.008;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;" parent="zOpb9OyMeNOOgw9cBDXQ-28" source="zOpb9OyMeNOOgw9cBDXQ-29" target="zOpb9OyMeNOOgw9cBDXQ-29" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="130" as="sourcePoint" />
+            <mxPoint x="200" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zOpb9OyMeNOOgw9cBDXQ-29" value="&lt;div&gt;- books: Book*&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- size: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- librarian: Librarian&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- member: Member&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ Library()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ setBookSize():void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ DisplayBooks()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ Membership()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ SearchBook()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ GenerateToken():int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ mainMenu()&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:void&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;+ ~Library()&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" parent="zOpb9OyMeNOOgw9cBDXQ-28" vertex="1">
+          <mxGeometry y="50" width="240" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-8" value="" style="endArrow=blockThin;html=1;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;endFill=0;exitX=-0.007;exitY=0.565;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.424;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="zOpb9OyMeNOOgw9cBDXQ-14" target="zOpb9OyMeNOOgw9cBDXQ-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="479.76300000000026" y="590.019" as="sourcePoint" />
+            <mxPoint x="469.99799999999993" y="949.038" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="480" y="950" />
+              <mxPoint x="480" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-10" value="" style="endArrow=blockThin;html=1;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;endFill=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitX=1.003;exitY=0.559;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="zOpb9OyMeNOOgw9cBDXQ-19" target="zOpb9OyMeNOOgw9cBDXQ-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="940" y="1255.9259259259259" as="sourcePoint" />
+            <mxPoint x="969" y="270" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1050" y="1259" />
+              <mxPoint x="1050" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-12" value="1" style="endArrow=none;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.468;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="zOpb9OyMeNOOgw9cBDXQ-28" target="zOpb9OyMeNOOgw9cBDXQ-14">
+          <mxGeometry x="-1" y="3" relative="1" as="geometry">
+            <mxPoint x="430" y="1100" as="sourcePoint" />
+            <mxPoint x="590" y="1100" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1100" y="1535" />
+              <mxPoint x="1100" y="921" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-13" value="" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;shadow=0;dashed=0;strokeColor=default;strokeWidth=2;arcSize=4;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;fillColor=default;" vertex="1" connectable="0" parent="IduTdWM4vISgi4pQPpxe-12">
+          <mxGeometry x="-1" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-14" value="1" style="endArrow=none;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;align=left;verticalAlign=bottom;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="zOpb9OyMeNOOgw9cBDXQ-29" target="zOpb9OyMeNOOgw9cBDXQ-19">
+          <mxGeometry x="-0.9526" y="-6" relative="1" as="geometry">
+            <mxPoint x="475" y="1570" as="sourcePoint" />
+            <mxPoint x="460" y="1260" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="440" y="1560" />
+              <mxPoint x="440" y="1250" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IduTdWM4vISgi4pQPpxe-15" value="" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;shadow=0;dashed=0;strokeColor=default;strokeWidth=2;arcSize=4;fontFamily=Helvetica;fontSize=14;fontColor=default;fontStyle=0;fillColor=default;" vertex="1" connectable="0" parent="IduTdWM4vISgi4pQPpxe-14">
+          <mxGeometry x="-1" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

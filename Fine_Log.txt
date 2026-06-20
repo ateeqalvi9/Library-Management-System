@@ -1,0 +1,5 @@
+Member: a, Overdue Days: 0, Fine: 20.000000
+Member: a, Overdue Days: 0, Fine: 20.000000
+Member: 20, Overdue Days: 29, Fine: 51353723063224221878105229317009485236011008.000000
+Member: a, Overdue Days: 1, Fine: 20.000000
+Member: a, Overdue Days: 1, Fine: 20.000000
